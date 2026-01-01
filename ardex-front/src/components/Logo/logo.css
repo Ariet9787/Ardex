@@ -1,0 +1,9 @@
+h1 {
+  font-family: "Bitcount Prop Single", sans-serif;
+  color: rgb(18, 156, 18);
+  font-weight: 600;
+  letter-spacing: 1.4px;
+}
+h1 span {
+  color: rgb(100, 32, 228);
+}
