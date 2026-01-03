@@ -9,8 +9,26 @@ main {
 }
 .main-banner {
   background-image: url("/public/images/banner.png");
-  height: 200px;
+  height: 500px;
   background-size: cover; /* добавьте это */
   background-position: center; /* и это */
-  filter: blur(10px);
+  backdrop-filter: blur(100px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 20px;
+  margin-top: 30px;
+  position: relative;
+}
+.main-banner img {
+  height: 600px;
+  position: absolute;
+  right: 0;
+}
+.banner-title {
+  font-size: 48px;
+  font-family: "Bitcount Prop Single", sans-serif;
+  margin-left: 60px;
+  margin-bottom: 40px;
+  color: rgb(30, 233, 30);
 }

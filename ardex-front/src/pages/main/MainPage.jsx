@@ -7,9 +7,18 @@ function MainPage() {
       <div className="border"></div>
       <Container>
         <div className="main-banner">
-          <h1 className="Banner title">Winner among the winners...</h1>
+          <div>
+            <h2 className="banner-title">Winner among the winners...</h2>
 
-          <a href="/details">Подробности тут!</a>
+            <a href="/details">Подробности тут!</a>
+          </div>
+          <img src="/public/images/Steve.png" alt="Steve from Minecraft" />
+        </div>
+        <div className="news-section">
+          <div>"Coming soon"</div>
+        </div>
+        <div className="cards-section">
+          {/* Cards will be here, coming soon... */}
         </div>
       </Container>
     </main>
