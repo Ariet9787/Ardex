@@ -3,7 +3,15 @@ h1 {
   color: rgb(18, 156, 18);
   font-weight: 600;
   letter-spacing: 1.4px;
+  transition: color 0.6s ease-in-out;
 }
 h1 span {
   color: rgb(100, 32, 228);
+  transition: color 0.6s ease-in-out;
+}
+.hovered {
+  color: rgb(144, 41, 240);
+}
+.Ahovered {
+  color: rgb(102, 255, 0);
 }

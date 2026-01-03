@@ -1,4 +1,4 @@
 .container {
-  padding-left: clamp(20px, 10vw, 180px);
-  padding-right: clamp(20px, 10vw, 180px);
+  padding-left: clamp(18px, 10vw, 160px);
+  padding-right: clamp(18px, 10vw, 160px);
 }
