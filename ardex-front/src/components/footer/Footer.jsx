@@ -1,3 +1,12 @@
+import Logo from "../Logo/Logo.jsx";
+
 export default function Footer() {
-  return <div>Footer</div>;
+  return (
+    <footer>
+      <div className="end-div">
+        <Logo />
+        <p>Explore what you like</p>
+      </div>
+    </footer>
+  );
 }

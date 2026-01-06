@@ -1,8 +1,19 @@
-import axios from "axios";
+import data from "./data.json"; // Импортируем весь объект из JSON
 
-const api = axios.create({
-  baseURL: "http://localhost:5000",
-  timeout: 10000,
-});
+// Добавляем параметр category в скобки!
+export const getNews = async (category = "all") => {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      // Берем массив новостей из ключа newsData
+      const articles = data.newsData;
 
-export default api;
+      if (category === "all") {
+        resolve(articles);
+      } else {
+        // В вашем JSON поле называется "game", а не "category"
+        const filtered = articles.filter((item) => item.game === category);
+        resolve(filtered);
+      }
+    }, 800);
+  });
+};

@@ -1,12 +1,7 @@
 main {
   background-color: rgb(7, 5, 5);
 }
-.border {
-  border: 1px solid rgb(122, 122, 122);
-  border-radius: 50px;
-  width: 90%;
-  margin: auto;
-}
+
 .main-banner {
   background-image: url("/public/images/banner.png");
   height: 500px;

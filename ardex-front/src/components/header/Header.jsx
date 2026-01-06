@@ -1,5 +1,6 @@
 import Logo from "../Logo/Logo.jsx";
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import "./header.css";
 
 export default function Header() {
@@ -13,7 +14,9 @@ export default function Header() {
       <Logo />
 
       <ul className="main-nav">
-        <li>News</li>
+        <li>
+          <Link to="/news">News</Link>
+        </li>
         <li>{profileStatus}</li>
 
         <li className="services-li" onClick={toggleServices}>
@@ -39,7 +42,11 @@ export default function Header() {
           </ul>
         </li>
         <li>
-          <img src="./assets/icons/settings-svgrepo-com.svg" alt="" />
+          <img
+            className="setting-icon"
+            src="/icons/settings-svgrepo-com.svg"
+            alt=""
+          />
         </li>
       </ul>
     </header>

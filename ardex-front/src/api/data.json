@@ -1,0 +1,67 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "SkopyIn1432",
+      "email": "skopyin1432@example.com",
+      "password": "1234A"
+    },
+    {
+      "id": 2,
+      "name": "JaneDoe",
+      "email": "janedoe@example.com",
+      "password": "1234B"
+    }
+  ],
+  "newsData": [
+    {
+      "id": 1,
+      "title": "Roblox has been blocked in Russia",
+      "game": "Roblox",
+      "date": "2025.012.15",
+      "createdBy": "Ardex News"
+    },
+    {
+      "id": 2,
+      "title": "New expansion pack released for Minecraft",
+      "game": "Minecraft",
+      "date": "2025.01.10",
+      "createdBy": "SkopyIn1432"
+    },
+    {
+      "id": 3,
+      "title": "Technoblade never dies",
+      "game": "Minecraft",
+      "date": "2022.06.22",
+      "createdBy": "Ardex News"
+    },
+    {
+      "id": 4,
+      "title": "Dream SMP returns with new members",
+      "game": "Minecraft",
+      "date": "2023.11.05",
+      "createdBy": "Dream"
+    },
+    {
+      "id": 5,
+      "title": "Technoblades dad challenges Dreams dad to a duel",
+      "game": "Minecraft",
+      "date": "2025.08.01",
+      "createdBy": "TechnobladeFan123"
+    },
+    {
+      "id": 6,
+      "title": "New CS:GO operation and Major announced",
+      "game": "CS:GO",
+      "date": "2026.01.05",
+      "createdBy": "Ardex News"
+    },
+    {
+      "id": 7,
+      "title": "Half-Life community buzz over remaster rumors",
+      "game": "Half-Life",
+      "date": "2026.01.04",
+      "createdBy": "Ardex News"
+    }
+  ]
+}

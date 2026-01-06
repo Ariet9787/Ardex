@@ -1,10 +1,11 @@
+import Border from "../../components/border/Border";
 import Container from "../../components/container/Container";
 import "./main-page.css";
 
 function MainPage() {
   return (
     <main>
-      <div className="border"></div>
+      <Border />
       <Container>
         <div className="main-banner">
           <div>
@@ -12,7 +13,7 @@ function MainPage() {
 
             <a href="/details">Подробности тут!</a>
           </div>
-          <img src="/public/images/Steve.png" alt="Steve from Minecraft" />
+          <img src="/images/Steve.png" alt="Steve from Minecraft" />
         </div>
         <div className="news-section">
           <div>"Coming soon"</div>
@@ -24,5 +25,5 @@ function MainPage() {
     </main>
   );
 }
-
+// Soon i will finish this page :)
 export default MainPage;

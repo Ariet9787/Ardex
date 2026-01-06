@@ -42,6 +42,7 @@ ul {
   top: 100%;
   right: 0;
   display: none;
+  z-index: 2;
 }
 
 .inside-ul.isopened {
@@ -54,4 +55,10 @@ ul {
   flex-direction: column;
   min-width: 200px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.setting-icon {
+  width: 24px;
+  height: 24px;
+  background-color: white;
+  border-radius: 20px;
 }
