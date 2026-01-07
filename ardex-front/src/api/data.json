@@ -19,7 +19,8 @@
       "title": "Roblox has been blocked in Russia",
       "game": "Roblox",
       "date": "2025.012.15",
-      "createdBy": "Ardex News"
+      "createdBy": "Ardex News",
+      "description": "Roblox has been blocked in Russia due to political reasons."
     },
     {
       "id": 2,
@@ -61,6 +62,20 @@
       "title": "Half-Life community buzz over remaster rumors",
       "game": "Half-Life",
       "date": "2026.01.04",
+      "createdBy": "Ardex News"
+    },
+    {
+      "id": 8,
+      "title": "Valorant introduces new agent and map",
+      "game": "Valorant",
+      "date": "2026.01.03",
+      "createdBy": "Ardex News"
+    },
+    {
+      "id": 9,
+      "title": "Among Us announces new game mode and features",
+      "game": "Among Us",
+      "date": "2026.01.02",
       "createdBy": "Ardex News"
     }
   ]

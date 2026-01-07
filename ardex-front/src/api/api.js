@@ -17,3 +17,16 @@ export const getNews = async (category = "all") => {
     }, 800);
   });
 };
+export const getBuyServices = async (category = "all") => {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      const services = data.servicesData;
+
+      if (category === "all") {
+        resolve(services);
+      } else {
+        resolve(services.filter((item) => item.category === category));
+      }
+    }, 800);
+  });
+};

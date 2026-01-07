@@ -36,9 +36,9 @@ export default function Header() {
             </svg>
           </span>
           <ul className={`inside-ul ${isOpened ? "isopened" : ""}`}>
-            <li>Buy games</li>
-            <li>Buy game services</li>
-            <li>Sell game services</li>
+            <li>
+              <Link to="/buy-services">Buy game services</Link>
+            </li>
           </ul>
         </li>
         <li>
