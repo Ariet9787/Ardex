@@ -20,7 +20,7 @@ export const getNews = async (category = "all") => {
 export const getBuyServices = async (category = "all") => {
   return new Promise((resolve) => {
     setTimeout(() => {
-      const services = data.servicesData;
+      const services = data.servicesData || [];
 
       if (category === "all") {
         resolve(services);

@@ -8,10 +8,10 @@ function BuyServices() {
     <Searcher
       fetchData={getBuyServices}
       categories={categories}
-      searchKeys={["title", "description"]}
+      searchKeys={["name", "description"]}
       renderItem={(service) => (
         <article key={service.id} className="service-card">
-          <h3>{service.title}</h3>
+          <h3>{service.name}</h3>
           <p>{service.description}</p>
           <p>
             <strong>{service.price}$</strong>

@@ -2,6 +2,7 @@ import { useState, useEffect, useMemo } from "react";
 import Fuse from "fuse.js";
 import Border from "../border/Border";
 import Container from "../container/Container";
+import "./searcher.css";
 
 function Searcher({
   fetchData, // функция получения данных
@@ -36,12 +37,14 @@ function Searcher({
   const fuse = useMemo(() => {
     return new Fuse(items, {
       keys: searchKeys,
-      threshold: 0.3,
+      threshold: 0.2,
       ignoreLocation: true,
     });
   }, [items, searchKeys]);
 
-  const filteredItems = search ? fuse.search(search).map((r) => r.item) : items;
+  const filteredItems = search
+    ? fuse.search(search).map((r) => r.item)
+    : items || [];
 
   return (
     <section className="news-container">

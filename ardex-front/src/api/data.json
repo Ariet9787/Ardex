@@ -78,5 +78,31 @@
       "date": "2026.01.02",
       "createdBy": "Ardex News"
     }
+  ],
+  "servicesData": [
+    {
+      "id": 1,
+      "name": "Web Development",
+      "description": "Custom web development services",
+      "price": 80,
+      "date": "2026.01.01",
+      "category": "development"
+    },
+    {
+      "id": 2,
+      "name": "Mobile App Development",
+      "description": "Cross-platform mobile app development",
+      "price": 100,
+      "date": "2026.01.01",
+      "category": "development"
+    },
+    {
+      "id": 3,
+      "name": "UI/UX Design",
+      "description": "User interface and user experience design",
+      "price": 40,
+      "date": "2026.01.01",
+      "category": "design"
+    }
   ]
 }
