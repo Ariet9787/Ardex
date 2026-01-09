@@ -3,11 +3,13 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import "./header.css";
 
-export default function Header() {
+export default function Header({ theme, setTheme }) {
   const [isOpened, setIsOpened] = useState(false);
+  const [isClicked, setIsClicked] = useState(false);
   const profileStatus = "Profile";
 
   const toggleServices = () => setIsOpened((o) => !o);
+  const toggleSettings = () => setIsClicked((c) => !c);
 
   return (
     <header>
@@ -41,14 +43,23 @@ export default function Header() {
             </li>
           </ul>
         </li>
-        <li>
+        <li onClick={toggleSettings}>
           <img
             className="setting-icon"
             src="/icons/settings-svgrepo-com.svg"
             alt=""
           />
         </li>
+        <ul>
+          <li onClick={() => setTheme(theme === "light" ? "dark" : "light")}>
+            Theme: {theme}
+          </li>
+          <li></li>
+        </ul>
       </ul>
     </header>
   );
 }
+// export const theme = { color };
+
+export const theme = { color: "light" };

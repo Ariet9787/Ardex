@@ -1,11 +1,9 @@
 header {
   padding: 0 50px;
-  background-color: rgb(7, 7, 7);
   display: flex;
   justify-content: space-between;
   align-items: center;
   height: 120px;
-  color: white;
 }
 ul {
   list-style: none;
@@ -14,6 +12,9 @@ ul {
   align-items: center;
   margin: 0;
   padding: 0;
+}
+svg {
+  color: aliceblue;
 }
 .services-li {
   display: flex;

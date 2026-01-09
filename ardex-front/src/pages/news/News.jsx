@@ -1,5 +1,6 @@
 import Searcher from "../../components/searcher/Searcher";
 import { getNews } from "../../api/api";
+import "./news.css";
 
 function News() {
   const categories = [
@@ -21,7 +22,9 @@ function News() {
           <div className="card-content">
             <span className="category-tag">{item.game}</span>
             <h3>{item.title}</h3>
-            <p>{item.date}</p>
+            <div className="dater">
+              <p>{item.date}</p>
+            </div>
           </div>
         </article>
       )}
